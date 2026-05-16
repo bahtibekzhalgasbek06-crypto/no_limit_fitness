@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: #000;
+    /* width: 1000px;
+    height: 700px; */
+}
+
+.gym-form{
+    width: 340px;
+    padding: 0;
+    margin: 450px;
+    margin-top: -250px;
+    padding: 10px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+    display:flex;
+    justify-content: center;
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+}
+
+.gym-form h2{
+    color:rgb(134, 134, 134);
+    font-size:28px;
+}
+
+.gym-form input{
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:rgba(255,255,255,0.2);
+    color:white;
+}
+
+.gym-form input::placeholder{
+    color:#ddd;
+}
+
+.gym-form input:focus{
+    outline:none;
+    box-shadow:0 0 10px rgb(112, 112, 112);
+}
+
+.gym-form button{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:orange;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.gym-form button:hover{
+    background:red;
+    transform:scale(1.05);
+}
+
+label{
+    color: rgb(134,134,134);
+    text-align:left;
+    width:100%;
+}
+
+.gym-form select{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:rgba(255,255,255,0.2);
+    color:rgb(255, 255, 255);
+}
+
+.gym-form option{
+    color: #000;
+    background: gray;
+}
+
+/* .img-1{
+    width:200px;
+    position:absolute;
+    top: 500px;
+    animation:drop 1.5s ease-out forwards;
+    margin: 30px;
+    margin-left: 840px;
+    z-index: -2 ;
+}
+
+@keyframes drop{
+
+    0%{
+        top: -1000px;
+        rotate: 0deg;
+    }
+
+    100%{
+        rotate: 40deg;
+        top: 400px;
+    }
+
+} */
+
+.img-2{
+    width:350px;
+    position:relative;
+    left: 0px;
+    top: 200px;
+    animation:left 1.5s ease-out forwards;
+    z-index: -3;
+    rotate: 90deg;
+}
+
+@keyframes left{
+
+    0%{
+        left: -700px;
+        rotate: 90deg;
+    }
+
+    70%{
+        rotate: 90deg;
+    }
+
+    100%{
+        left: 0px;
+        rotate: 90deg;
+    }
+
+}
+
+.img-3{
+    width:350px;
+    position:relative;
+    right: -420px;
+    top: 200px;
+    animation: right 1.5s ease-out forwards;
+    z-index: -3;
+    rotate: 90deg;
+}
+
+@keyframes right{
+
+    0%{
+        right: -1000px;
+        rotate: 90deg;
+    }
+
+    70%{
+        rotate: 90deg;
+    }
+
+    100%{
+        right: -550px;
+        rotate: 90deg;
+    }
+
+}
+
+.img-4{
+    width: 260px;
+    z-index: -3;
+    position: relative;
+    right: 350px;
+    animation: gan 1.5s ease-out forwards;
+}
+
+@keyframes gan{
+
+    0%{
+        top: 1000px;
+    }
+
+    100%{
+        top: 100px;
+        left: -200px;
+    }
+}
